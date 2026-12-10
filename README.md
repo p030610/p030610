@@ -1,4 +1,4 @@
-# About Me
+ # About Me
 
 I'm an undergraduate at **Ajou University** majoring in **Software & Computer Engineering** (2020–).
 
@@ -103,7 +103,7 @@ Sep. 2026 – Dec. 2026
 
 ## Selected Awards
 
-
+- **Popularity Award** Ajou 2026-2 SOFTCON, Research Division.
 - **Bronze Prize**, CNU Sw-it Algorithm Competition, with Ajou Univ, KAIST, Kyunghee Univ, Yonsei Univ — October 2026
 
 - **Excellence Prize**, Ajou University Programming Contest (APC), Division 1 — May 2026
@@ -112,6 +112,7 @@ Sep. 2026 – Dec. 2026
   - Developed a mobile application for protecting digitally vulnerable users from SMS phishing
 - **3rd Prize**, Industrial Mathematics Programming Competition, Department of Mathematics, Ajou University — Nov. 2025
 - **10th Place**, COSS CNU Algorithm Competition — Sep. 2025
+  
 
 ---
 
