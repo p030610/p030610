@@ -43,7 +43,7 @@ Jun. 2026 – present.
 
 ## Selected Research Projects
 
-### Controllable Speech-Driven Lip-Sync Generation for Stylized Characters - https://p030610.github.io/konet/
+### Controllable Speech-Driven Lip-Sync Generation for Stylized Characters
 
 **Computer Graphics Lab, Ajou University**
 
