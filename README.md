@@ -26,7 +26,7 @@ I study **computational imaging and geometry-aware learning for reconstructing m
 ## Research Experience
 
 ### Undergraduate Research Fellow  
-**IMML Lab, UNIST**
+**Interactive Multimodal Machine Learning Lab, UNIST**  
 Jan. 2027 - Present.
 
 ### Undergraduate Research Assistant
