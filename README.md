@@ -27,6 +27,7 @@ I study **computational imaging and geometry-aware learning for reconstructing m
 
 ### Undergraduate Research Fellow  
 **IMML Lab, UNIST**
+Jan. 2027 - Present.
 
 ### Undergraduate Research Assistant
 **Computer Graphics Lab, Ajou University**  
@@ -37,7 +38,7 @@ Nov. 2025 – Dec. 2026
 
 ### Research Intern
 **SSNetworks**  
-Jun. 2026 – present.
+Jun. 2026 – Present.
 
 - Researched on data generation and processing for AI-driven livestock vision systems.
 - Developed synthetic data generation, annotation, preprocessing, and validation workflows for downstream computer vision applications.
