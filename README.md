@@ -25,9 +25,12 @@ I study **computational imaging and geometry-aware learning for reconstructing m
 
 ## Research Experience
 
+### Undergraduate Research Fellow  
+**IMML Lab, UNIST**
+
 ### Undergraduate Research Assistant
 **Computer Graphics Lab, Ajou University**  
-Nov. 2025 – Present
+Nov. 2025 – Dec. 2026
 
 - Conduct research on facial animation, motion representation, and image synthesis.
 - Explore explicit geometric representations for controllable visual synthesis.
